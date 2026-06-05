@@ -73,3 +73,7 @@ npm start
 ## License
 
 MIT
+
+
+
+git clone https://github.com/spacegru31/lgs.git
