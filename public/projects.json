@@ -1,0 +1,20 @@
+[
+  {
+    "id": "project-001",
+    "name": "Arcturian Series Bible",
+    "category": "Narrative Design",
+    "price": "Concept Only",
+    "description": "A deep dive into speculative world-building...",
+    "image": "/images/arcturian-concept.jpg",
+    "slug": "arcturian-series"
+  },
+  {
+    "id": "project-002",
+    "name": "Bauhaus Crochet Collection",
+    "category": "Textile Art",
+    "price": "Exhibition Piece",
+    "description": "Minimalist forms in sustainable wool...",
+    "image": "/images/bauhaus-knit.jpg",
+    "slug": "bauhaus-crochet"
+  }
+]
